@@ -17,40 +17,27 @@
             background-color: #000;
         }
 
-        /* Wrapper clips the oversized iframe so the video covers the whole screen */
-        .video-wrap {
-            position: fixed;
-            inset: 0;
-            overflow: hidden;
-            background: #000;
-        }
-
-        /* "Cover" behaviour for a 16:9 video: always at least as big as the viewport */
+        /* Full viewport, no cropping, so the progress bar and all controls stay visible */
         .fullscreen-bg {
             position: absolute;
-            top: 50%;
-            left: 50%;
+            top: 0;
+            left: 0;
             width: 100vw;
-            height: 56.25vw;      /* 16:9 based on width */
-            min-height: 100vh;
-            min-width: 177.78vh;  /* 16:9 based on height */
-            transform: translate(-50%, -50%);
+            height: 100vh;
             border: none;
         }
     </style>
 </head>
 <body>
 
-    <div class="video-wrap">
-        <iframe
-            class="fullscreen-bg"
-            src="https://www.youtube.com/embed/8GubWhQRNsA?autoplay=1&mute=1&loop=1&playlist=8GubWhQRNsA&controls=0&rel=0&playsinline=1"
-            title="CRAV-Food-Ordering-System"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen>
-        </iframe>
-    </div>
+    <iframe
+        class="fullscreen-bg"
+        src="https://www.youtube.com/embed/8GubWhQRNsA"
+        title="CRAV-Food-Ordering-System"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen>
+    </iframe>
 
 </body>
 </html>
