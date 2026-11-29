@@ -616,11 +616,11 @@
     }
 
     /* =========================================================
-       Project Documents Grid (5 Existing Cards)
+       Project Documents Grid (6 Cards)
        ========================================================= */
     .documents-grid {
       display: grid;
-      grid-template-columns: repeat(5, minmax(0, 1fr));
+      grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 16px;
     }
 
@@ -1195,10 +1195,10 @@
           </form>
 
           <div class="filter-pills" id="filterPills" role="group" aria-label="Filter by category or format">
-            <button type="button" class="filter-pill active" data-filter="all">All (20)</button>
-            <button type="button" class="filter-pill" data-filter="document">Documents (5)</button>
+            <button type="button" class="filter-pill active" data-filter="all">All (21)</button>
+            <button type="button" class="filter-pill" data-filter="document">Documents (6)</button>
             <button type="button" class="filter-pill" data-filter="diagram">Diagrams (15)</button>
-            <button type="button" class="filter-pill" data-filter="pdf">PDF (5)</button>
+            <button type="button" class="filter-pill" data-filter="pdf">PDF (6)</button>
           </div>
 
           <div class="hero-stats" aria-label="Project Statistics">
@@ -1209,7 +1209,7 @@
                 </svg>
               </span>
               <div class="stat-text">
-                <strong id="statDocsCount">5</strong>
+                <strong id="statDocsCount">6</strong>
                 <span>Documents</span>
               </div>
             </div>
@@ -1272,6 +1272,14 @@
               <p class="section-subtitle">Essential project reports and documentation.</p>
             </div>
           </div>
+
+          <!-- NEW: Project video button -->
+          <a href="https://yashhh710.github.io/CRAV-Food-Ordering-System/documents/video.html" target="_blank" rel="noopener" class="btn-outline-red">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M8 5v14l11-7z"/>
+            </svg>
+            WATCH PROJECT VIDEO &#8599;
+          </a>
         </div>
 
         <div class="documents-grid" id="documentsGrid">
@@ -1316,8 +1324,8 @@
             </div>
           </a>
 
-          <!-- 3. COCOMO & EVA Report -->
-          <a href="./CRAV_COCOMO_EVA_Report.pdf" target="_blank" rel="noopener" class="doc-card searchable-card" data-type="document" data-format="pdf" data-title="COCOMO &amp; EVA Report CRAV_COCOMO_EVA_Report.pdf">
+          <!-- 3. COCOMO Report (split from the old COCOMO & EVA Report) -->
+          <a href="./documents/CRAV_COCOMO_Report.pdf" target="_blank" rel="noopener" class="doc-card searchable-card" data-type="document" data-format="pdf" data-title="COCOMO Report Effort Estimation CRAV_COCOMO_Report.pdf">
             <div>
               <div class="doc-card-top">
                 <span class="doc-icon-badge" aria-hidden="true">
@@ -1327,9 +1335,9 @@
                     <line x1="6" y1="20" x2="6" y2="14"></line>
                   </svg>
                 </span>
-                <h3 class="doc-title">COCOMO &amp; EVA Report</h3>
+                <h3 class="doc-title">COCOMO Report</h3>
               </div>
-              <p class="doc-desc">Effort estimation and project evaluation.</p>
+              <p class="doc-desc">COCOMO II object point effort estimation.</p>
             </div>
             <div class="doc-footer">
               <span class="doc-action">OPEN DOCUMENT &#8599;</span>
@@ -1337,7 +1345,27 @@
             </div>
           </a>
 
-          <!-- 4. System Diagrams Presentation -->
+          <!-- 4. EVA Report (split from the old COCOMO & EVA Report) -->
+          <a href="./documents/CRAV_EVA_Report.pdf" target="_blank" rel="noopener" class="doc-card searchable-card" data-type="document" data-format="pdf" data-title="EVA Report Earned Value Analysis CRAV_EVA_Report.pdf">
+            <div>
+              <div class="doc-card-top">
+                <span class="doc-icon-badge" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="22 7 13.5 15.5 8.5 10.5 2 17"></polyline>
+                    <polyline points="16 7 22 7 22 13"></polyline>
+                  </svg>
+                </span>
+                <h3 class="doc-title">EVA Report</h3>
+              </div>
+              <p class="doc-desc">Earned Value Analysis and project progress.</p>
+            </div>
+            <div class="doc-footer">
+              <span class="doc-action">OPEN DOCUMENT &#8599;</span>
+              <span class="doc-format-tag">PDF</span>
+            </div>
+          </a>
+
+          <!-- 5. System Diagrams Presentation -->
           <a href="./CRAV_System_Diagrams_Documentation.pdf" target="_blank" rel="noopener" class="doc-card searchable-card" data-type="document" data-format="pdf" data-title="System Diagrams Presentation CRAV_System_Diagrams_Documentation.pdf">
             <div>
               <div class="doc-card-top">
@@ -1358,7 +1386,7 @@
             </div>
           </a>
 
-          <!-- 5. Test Case Document -->
+          <!-- 6. Test Case Document -->
           <a href="./CRAV_Software_Testing_Test_Cases.pdf" target="_blank" rel="noopener" class="doc-card searchable-card" data-type="document" data-format="pdf" data-title="Test Case Document Software Testing Test Cases CRAV_Software_Testing_Test_Cases.pdf">
             <div>
               <div class="doc-card-top">
@@ -1559,7 +1587,7 @@
           <div class="about-card">
             <h3>Repository Overview</h3>
             <ul class="about-list">
-              <li><span class="about-dot"></span><span>5 Project Documents (PDF)</span></li>
+              <li><span class="about-dot"></span><span>6 Project Documents (PDF)</span></li>
               <li><span class="about-dot"></span><span>15 Draw.io Architecture &amp; System Diagrams</span></li>
               <li><span class="about-dot"></span><span>Instant search &amp; category filtering (press <code>/</code> to search)</span></li>
               <li><span class="about-dot"></span><span>Zero external dependencies — single-file static deployment</span></li>
