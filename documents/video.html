@@ -4,11 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CRAV-Food-Ordering-System</title>
-    
+
     <link rel="icon" href="https://img.icons8.com/?size=100&id=Jl4RFd9wbcRM&format=png&color=000000" type="image/png">
 
     <style>
-        /* Removes all margins and scrollbars, sets background to black */
         body, html {
             margin: 0;
             padding: 0;
@@ -18,27 +17,40 @@
             background-color: #000;
         }
 
-        /* Forces the iframe to take up the entire viewport */
+        /* Wrapper clips the oversized iframe so the video covers the whole screen */
+        .video-wrap {
+            position: fixed;
+            inset: 0;
+            overflow: hidden;
+            background: #000;
+        }
+
+        /* "Cover" behaviour for a 16:9 video: always at least as big as the viewport */
         .fullscreen-bg {
             position: absolute;
-            top: 0;
-            left: 0;
+            top: 50%;
+            left: 50%;
             width: 100vw;
-            height: 100vh;
+            height: 56.25vw;      /* 16:9 based on width */
+            min-height: 100vh;
+            min-width: 177.78vh;  /* 16:9 based on height */
+            transform: translate(-50%, -50%);
             border: none;
         }
     </style>
 </head>
 <body>
 
-    <iframe 
-        class="fullscreen-bg" 
-        
-        src="https://youtu.be/8GubWhQRNsA?si=BecLdlRHJmStft07&autoplay=1&mute=1" 
-        title="CRAV-Food-Ordering-System" 
-        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
-        allowfullscreen>
-    </iframe>
+    <div class="video-wrap">
+        <iframe
+            class="fullscreen-bg"
+            src="https://www.youtube.com/embed/8GubWhQRNsA?autoplay=1&mute=1&loop=1&playlist=8GubWhQRNsA&controls=0&rel=0&playsinline=1"
+            title="CRAV-Food-Ordering-System"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen>
+        </iframe>
+    </div>
 
 </body>
 </html>
